@@ -29,6 +29,40 @@ body {
 }
 
 /* базовое стилевое оформление */
+
+.window:target {
+opacity: 1;
+visibility: visible;
+}
+
+.window {
+  transition: 0.5s;
+position: fixed;
+width: 100%;
+height: 100dvh;
+top: 0;
+left: 0;
+background: rgba(0, 0, 0, 0.8);
+z-index: 99;
+display: flex;
+justify-content: center;
+align-items: center;
+opacity: 0;
+visibility: hidden;
+}
+
+.window form {
+  margin-right: 0;
+background: #f0f0f0;
+max-width: 400px;
+width: 100%;
+max-height: 400px;
+height: 100dvh;
+border-radius: 20px;
+color: #000;
+padding: 20px;
+}
+
 .burger {
 display: none;
 }
